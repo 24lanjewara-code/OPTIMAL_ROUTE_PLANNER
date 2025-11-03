@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Optimal Delivery Route Planner</title>
+  <link rel="stylesheet" href="route.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🚚 Optimal Delivery Route Planner</h1>
+    <p class="subtitle">Find the most cost-efficient delivery paths using Dynamic Programming (Bellman–Ford)</p>
+
+    <label for="cityName">Add City Name:</label>
+    <input type="text" id="cityName" placeholder="e.g., Nagpur" />
+    <button onclick="addCity()">Add City</button>
+
+    <label for="routeInput">Add Route (Source, Destination, Cost):</label>
+    <input type="text" id="routeInput" placeholder="e.g., Nagpur Wardha 80" />
+    <button onclick="addRoute()">Add Route</button>
+
+    <label for="sourceCity">Select Source City:</label>
+    <select id="sourceCity"></select>
+
+    <button onclick="runBellmanFord()">Calculate Optimal Routes</button>
+
+    <div class="section">
+      <h3>🗺️ Added Cities:</h3>
+      <ul id="cityList"></ul>
+    </div>
+
+    <div class="section">
+      <h3>🔗 Added Routes:</h3>
+      <ul id="routeList"></ul>
+    </div>
+
+    <div class="output" id="output"></div>
+  </div>
+
+  <footer>Developed by Shreya Satpute | Dynamic Programming Project 🌐</footer>
+  <script src="route.js"></script>
+</body>
+</html>
